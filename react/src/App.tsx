@@ -1,8 +1,8 @@
-import './App.css'
-import { usePosts } from './hooks/usePosts'
+import "./App.css";
+import { usePosts } from "./hooks/usePosts";
 
 function App() {
-
+  // populating the data from the usePosts hook
   const { data: posts, isPending, isError } = usePosts();
 
   return (
@@ -19,7 +19,7 @@ function App() {
         ))}
       </div>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
