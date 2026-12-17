@@ -5,8 +5,14 @@ function App() {
   const { data: posts, loading, error } = usePosts();
   if (loading) return <div>Loading...</div>;
   if (error) return <div>Data Error</div>;
+
+  // Handle empty posts
+  if (posts.length === 0) {
+    return <div>No posts available</div>;
+  }
+
   return (
-    <>
+    <div>
       <h1>Posts</h1>
       <div className="post-container">
         {posts.map((post) => (
@@ -16,7 +22,7 @@ function App() {
           </div>
         ))}
       </div>
-    </>
+    </div>
   );
 }
 
