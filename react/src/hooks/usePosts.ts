@@ -7,6 +7,10 @@ export const usePosts = () => {
   const [loading, setLoading] = useState<boolean>(false);
   const [error, setError] = useState<unknown>(null);
 
+  useEffect(() => {
+    fetchData();
+  }, []);
+
   const fetchData = async () => {
     try {
       setLoading(true);
@@ -20,10 +24,6 @@ export const usePosts = () => {
       setLoading(false);
     }
   };
-
-  useEffect(() => {
-    fetchData();
-  }, []);
 
   return { data, loading, error };
 };
