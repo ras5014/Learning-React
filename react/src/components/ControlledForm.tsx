@@ -28,7 +28,7 @@ export default function ControlledForm() {
 
   return (
     <div>
-      <h1>Create a Post</h1>
+      <h1>Create a Post (Controlled Form)</h1>
       <form onSubmit={handleSubmit}>
         <label>Title:</label>
         <input
