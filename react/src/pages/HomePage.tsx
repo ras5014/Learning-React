@@ -1,9 +1,8 @@
-function HomePage() {
+export default function HomePage() {
   return (
-    <>
-      <h1>Home Page</h1>
-    </>
+    <div>
+      <h1 className="text-amber-300">Home Page</h1>
+      <p>This is my home page</p>
+    </div>
   );
 }
-
-export default HomePage;
