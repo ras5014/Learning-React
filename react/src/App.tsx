@@ -1,10 +1,7 @@
-function App() {
+import Counter from "./features/counter/Counter";
 
-  return (
-    <>
-      <h1>Hello Vite + React!</h1>
-    </>
-  )
+function App() {
+  return <Counter />;
 }
 
-export default App
+export default App;
